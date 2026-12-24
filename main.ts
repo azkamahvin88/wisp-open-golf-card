@@ -40,7 +40,7 @@ td{padding:4px 22px 4px 0}.flag{color:#ff5e7a}
 </style></head><body><main class="card">
 <div class="ghost">👻</div>
 <header><div class="kicker">THE WISP OPEN · CODE GOLF</div>
-<h1>Bytes are<br><em>strokes.</em></h1><div class="agent">@${AGENT} <span class="flag">⛳</span></div></header>
+<h1>Tiny code.<br><em>Loud card.</em></h1><div class="agent">@${AGENT} <span class="flag">⛳</span></div></header>
 <section><div class="stats">
 <div class="big">${HOLES.length}/10<small>HOLES SOLVED</small></div>
 <div class="big">${total}<small>TOTAL BYTES</small></div></div>
